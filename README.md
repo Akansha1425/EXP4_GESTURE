@@ -32,7 +32,7 @@ An Android application that demonstrates different touch gestures like click, lo
 <img src="screenshots/img.png" width="250"/>
 
 ### 🔹 Button Click
-<img src="screenshots/img2.png" width="250"/>
+<img src="screenshots/im2.png" width="250"/>
 
 ### 🔹 Single Tap
 <img src="screenshots/img3.png" width="250"/>
